@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 
 # Install Xapian core if not already present
 if [[ ! -d xapian-core-1.2.13 ]]
